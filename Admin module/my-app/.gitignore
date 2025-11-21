@@ -1,0 +1,56 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+
+@"
+# Node / build
+node_modules/
+dist/
+build/
+.vite/
+
+# Env & secrets
+.env
+.env.local
+.env.*.local
+config.env
+
+# Logs & temp
+npm-debug.log*
+yarn-debug.log*
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Uploads / binary blobs
+uploads/
+*.exe
+*.dll
+"@ | Out-File -Encoding utf8 .gitignore

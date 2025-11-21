@@ -1,0 +1,5 @@
+Admin module/my-app/node_modules/
+Admin module/my-app/dist/
+Admin module/my-app/build/
+Admin module/my-app/.vite/
+.env
